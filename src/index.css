@@ -1,0 +1,84 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+:root {
+  --bg: #ffffff;
+  --text: #000000;
+  --card: #f5f5f5;
+}
+
+.dark {
+  --bg: #121212;
+  --text: #ffffff;
+  --card: #1e1e1e;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--card);
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 8px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.task span {
+  flex: 1;
+  text-align: left;
+}
+
+
+.task:hover {
+  transform: scale(1.01);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+
+.done {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.task button {
+  border: none;
+  background: transparent;
+  font-size: 16px;
+}
+
+button {
+  padding: 6px 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  background: transparent;
+}
+
+
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+}
+
+input, button {
+  color: var(--text);
+  background: var(--bg);
+}
+
+input {
+  border: 1px solid #ccc;
+}
+
+.dark input {
+  border: 1px solid #555;
+}
